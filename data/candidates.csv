@@ -1,0 +1,5 @@
+name,age,education,field_of_study,skills,sectors,city,state,willing_to_relocate,family_income,employed_full_time
+Sample: CS graduate,22,Graduate,Computer Science,Python; SQL; Pandas; Flask,IT and Software; Banking and Finance,Visakhapatnam,Andhra Pradesh,yes,450000,no
+Sample: Commerce graduate,21,Graduate,Commerce,MS Excel; Tally; Accounting,Banking and Finance,Guntur,Andhra Pradesh,no,300000,no
+Sample: ITI electrician,20,ITI,Electrical,Electrical Wiring; Electrical Safety,Energy; Manufacturing,Visakhapatnam,Andhra Pradesh,no,220000,no
+Sample: Class 12,19,12th,Any,Communication; Customer Service,Retail; Hospitality and Tourism,Vijayawada,Andhra Pradesh,no,180000,no

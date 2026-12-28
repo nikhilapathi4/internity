@@ -1,0 +1,30 @@
+# Scoring criteria. Change these numbers to change the ranking; no code edits needed.
+weights:            # share of the final score, must add up to 1
+  skills: 0.45
+  education: 0.20
+  sector: 0.20
+  location: 0.15
+
+skills:
+  fuzzy_threshold: 0.55   # similarity (0-1) needed to count "MS Excel" as "Excel"
+
+education:
+  exact_field: 1.0        # the listing asks for the candidate's field
+  any_field: 0.8          # the listing accepts every field
+  other_field: 0.3
+
+location:
+  same_city: 1.0
+  remote: 1.0
+  same_state: 0.7
+  relocate: 0.5           # elsewhere, and the candidate is willing to move
+
+minimum_score: 0.35       # weaker matches are not shown
+
+# PM Internship Scheme checks, as reported for the 2026 revision of the scheme.
+# The rules have changed since the 2024 pilot, so confirm them on the official
+# portal (pminternship.mca.gov.in) before relying on them.
+eligibility:
+  min_age: 18
+  max_age: 25
+  max_family_income: 800000   # rupees per year

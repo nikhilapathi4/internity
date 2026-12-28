@@ -1,0 +1,33 @@
+id,title,company,sector,skills,min_education,fields,city,state,mode
+SAMPLE-01,Data Analyst Intern,Sample Company A,IT and Software,Python; SQL; Excel,Graduate,Computer Science; Statistics,Hyderabad,Telangana,On-site
+SAMPLE-02,Machine Learning Intern,Sample Company B,IT and Software,Python; Machine Learning; Pandas,Graduate,Computer Science,Bengaluru,Karnataka,On-site
+SAMPLE-03,Web Development Intern,Sample Company C,IT and Software,HTML; CSS; JavaScript,Diploma,Computer Science,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-04,Backend Developer Intern,Sample Company D,IT and Software,Python; Flask; SQL,Graduate,Computer Science,Pune,Maharashtra,Remote
+SAMPLE-05,Software Testing Intern,Sample Company E,IT and Software,Java; Manual Testing; SQL,Diploma,Computer Science,Chennai,Tamil Nadu,On-site
+SAMPLE-06,IT Support Intern,Sample Company F,IT and Software,Computer Hardware; Networking; Communication,12th,Any,Vijayawada,Andhra Pradesh,On-site
+SAMPLE-07,Bank Operations Intern,Sample Company G,Banking and Finance,Excel; Accounting; Communication,Graduate,Commerce; Management,Mumbai,Maharashtra,On-site
+SAMPLE-08,Accounts Intern,Sample Company H,Banking and Finance,Tally; Accounting; Excel,Graduate,Commerce,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-09,Financial Data Intern,Sample Company I,Banking and Finance,Python; Excel; Statistics,Graduate,Commerce; Statistics; Computer Science,Mumbai,Maharashtra,Remote
+SAMPLE-10,Insurance Field Intern,Sample Company J,Banking and Finance,Communication; Sales; Customer Service,12th,Any,Guntur,Andhra Pradesh,On-site
+SAMPLE-11,Electrician Trainee Intern,Sample Company K,Energy,Electrical Wiring; Electrical Safety,ITI,Electrical,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-12,Solar Installation Intern,Sample Company L,Energy,Electrical Wiring; Solar Panels; Electrical Safety,ITI,Electrical,Jaipur,Rajasthan,On-site
+SAMPLE-13,Refinery Operations Intern,Sample Company M,Energy,Process Monitoring; Safety Procedures,Diploma,Chemical; Mechanical,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-14,Energy Data Intern,Sample Company N,Energy,Excel; Data Entry; Statistics,Graduate,Any,New Delhi,Delhi,Remote
+SAMPLE-15,Vehicle Assembly Intern,Sample Company O,Automotive,Machine Operation; Safety Procedures,ITI,Mechanical,Chennai,Tamil Nadu,On-site
+SAMPLE-16,Automotive Design Intern,Sample Company P,Automotive,AutoCAD; SolidWorks,Diploma,Mechanical,Pune,Maharashtra,On-site
+SAMPLE-17,Quality Inspection Intern,Sample Company Q,Manufacturing,Quality Control; Measurement Tools; Excel,Diploma,Mechanical; Electrical,Hyderabad,Telangana,On-site
+SAMPLE-18,CNC Operator Intern,Sample Company R,Manufacturing,Machine Operation; CNC Programming,ITI,Mechanical,Coimbatore,Tamil Nadu,On-site
+SAMPLE-19,Pharma Production Intern,Sample Company S,Healthcare,Quality Control; Laboratory Work,Graduate,Pharmacy; Chemistry,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-20,Hospital Administration Intern,Sample Company T,Healthcare,Communication; Data Entry; Excel,Graduate,Any,Hyderabad,Telangana,On-site
+SAMPLE-21,Community Health Intern,Sample Company U,Healthcare,Communication; Data Entry,12th,Any,Srikakulam,Andhra Pradesh,On-site
+SAMPLE-22,Front Office Intern,Sample Company V,Hospitality and Tourism,Communication; Customer Service; English,12th,Any,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-23,Kitchen Operations Intern,Sample Company W,Hospitality and Tourism,Food Preparation; Food Safety,10th,Any,Hyderabad,Telangana,On-site
+SAMPLE-24,Travel Desk Intern,Sample Company X,Hospitality and Tourism,Communication; Excel; Customer Service,Graduate,Any,Kochi,Kerala,Remote
+SAMPLE-25,Store Operations Intern,Sample Company Y,Retail,Customer Service; Sales; Communication,10th,Any,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-26,Digital Marketing Intern,Sample Company Z,Retail,Social Media; Content Writing; Canva,Graduate,Any,Bengaluru,Karnataka,Remote
+SAMPLE-27,Warehouse Intern,Sample Company AA,Logistics,Inventory Management; Data Entry,12th,Any,Vijayawada,Andhra Pradesh,On-site
+SAMPLE-28,Supply Chain Analyst Intern,Sample Company AB,Logistics,Excel; SQL; Inventory Management,Graduate,Management; Computer Science,Chennai,Tamil Nadu,On-site
+SAMPLE-29,Site Engineering Intern,Sample Company AC,Construction,AutoCAD; Surveying; Safety Procedures,Diploma,Civil,Vijayawada,Andhra Pradesh,On-site
+SAMPLE-30,Agriculture Field Intern,Sample Company AD,Agriculture,Data Collection; Communication,12th,Any,Kurnool,Andhra Pradesh,On-site
+SAMPLE-31,Machine Maintenance Intern,Sample Company AE,Manufacturing,Electrical Wiring; Machine Operation,ITI,Electrical; Mechanical,Visakhapatnam,Andhra Pradesh,On-site
+SAMPLE-32,Building Wiring Intern,Sample Company AF,Construction,Electrical Wiring; Electrical Safety; Measurement Tools,ITI,Electrical,Vijayawada,Andhra Pradesh,On-site
